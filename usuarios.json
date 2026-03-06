@@ -1,0 +1,27 @@
+{
+
+    "usarios": [
+        {
+            "Id": 1,
+            "Nome": "Juan Pérez",
+            "Email": "juan.perez@example.com",
+            "Tipo" : "Leitora",
+            "Idade": 30,
+            "RedesSociais": {
+                "Facebook": "https://www.facebook.com/juan.perez",
+                "Twitter": "https://twitter.com/juanperez"
+            }
+        },
+                {
+            "Id": 2,
+            "Nome": "Maria Pérez",
+            "Email": "maria.perez@example.com",
+            "Tipo" : "Autora",
+            "Idade": 22,
+            "RedesSociais": {
+                "Facebook": "https://www.facebook.com/maria.perez",
+                "Twitter": "https://twitter.com/mariaperez"
+            }
+        }
+    ]
+}
